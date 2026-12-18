@@ -1,0 +1,19 @@
+# Donnees : telechargees par run.sh, jamais dans Git
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+
+# Resultats et journaux : produits par le pipeline
+results/*
+!results/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Environnement Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Fichiers temporaires
+tmp.*
