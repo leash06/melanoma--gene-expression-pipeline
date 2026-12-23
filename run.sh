@@ -28,7 +28,7 @@ VENV="$RACINE/.venv"
 # --- Donnees GEO -------------------------------------------------------------
 ACCESSION="GSE15605"
 BASE_GEO="https://ftp.ncbi.nlm.nih.gov/geo"
-URL_BRUT="https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE15605&format=file"
+URL_BRUT="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15605/suppl/GSE15605_RAW.tar"
 URL_SERIE="$BASE_GEO/series/GSE15nnn/GSE15605/matrix/GSE15605_series_matrix.txt.gz"
 URL_ANNOT="$BASE_GEO/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz"
 FICHIER_BRUT="GSE15605_RAW.tar"
