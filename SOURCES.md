@@ -20,4 +20,4 @@
 | `GSE15605_series_matrix.txt.gz` | https://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15605/matrix/GSE15605_series_matrix.txt.gz | ~17 Mo |
 | `GPL570.annot.gz` | https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz | annotation des sondes |
 
-Sommes SHA-256 de reference : dossier `checksums/`.
+Sommes SHA-256 de reference : calculees localement dans `checksums/` au premier telechargement.

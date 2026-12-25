@@ -17,3 +17,6 @@ __pycache__/
 
 # Fichiers temporaires
 tmp.*
+
+# Sommes de reference generees localement au 1er telechargement
+checksums/*.sha256

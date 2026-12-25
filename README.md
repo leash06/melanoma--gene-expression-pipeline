@@ -97,7 +97,7 @@ projet_melanome/
 │   └── test_analyse.py     11 tests automatiques (donnees synthetiques)
 ├── cron/
 │   └── installer_cron.sh   installation de la tache planifiee
-├── checksums/              sommes SHA-256 de reference des donnees brutes
+├── checksums/              sommes SHA-256 de reference generees au 1er telechargement
 ├── data/                   (non versionne, cree par run.sh)
 │   ├── raw/                donnees brutes GEO, en lecture seule
 │   └── clean/              donnees nettoyees par les tubes shell
@@ -134,9 +134,9 @@ projet_melanome/
 
 ## Integrite et droits d'acces
 
-- Les sommes SHA-256 de reference sont dans `checksums/`. A chaque lancement,
-  `sha256sum -c` verifie les donnees brutes ; si une reference manque, elle
-  est calculee au premier telechargement puis versionnee.
+- Les sommes SHA-256 de reference sont generees dans `checksums/` au premier
+  telechargement (non versionnees). A chaque lancement, `sha256sum -c` verifie
+  les donnees brutes ; une reference manquante est recalculee automatiquement.
 - Les donnees brutes sont mises en lecture seule (`chmod 444` : `r--r--r--`).
 - Les scripts sont executables (`chmod +x`), les journaux en `640`.
 
